@@ -1,0 +1,5 @@
+__pycache__/
+.ipynb_checkpoints/
+*.model
+*.pyc
+Cell_Phones_and_Accessories_5.json
